@@ -73,6 +73,15 @@ export const NavBar = () => {
                 <span className="link-text">Projects</span>
                 <span className="link-indicator"></span>
               </Nav.Link>
+              
+              <Nav.Link 
+                href="#certificates" 
+                className={activeLink === 'certificates' ? 'active nav-link-custom' : 'nav-link-custom'} 
+                onClick={() => onUpdateActiveLink('certificates')}
+              >
+                <span className="link-text">Certifications</span>
+                <span className="link-indicator"></span>
+              </Nav.Link>
             </Nav>
             
             <span className="navbar-text">

@@ -52,9 +52,11 @@ export const Banner = () => {
 
     if (!isDeleting && updatedText === fullText) {
       setIsDeleting(true);
+      setDelta(2000);
     } else if (isDeleting && updatedText === "") {
       setIsDeleting(false);
       setLoopNum(loopNum + 1);
+      setDelta(500);
     }
   };
 
@@ -104,8 +106,8 @@ export const Banner = () => {
                   </div>
                   
                   <h1>
-                    <span className="greeting">Hi! I'm</span>
-                    <span className="name"> Raushan Kumar</span>
+                    <span className="greeting gradient-text">Hi! I'm</span>
+                    <span className="name gradient-text"> Raushan Kumar</span>
                     <span className="role-wrapper">
                       <span className="role-prefix">I'm a </span>
                       <span className="txt-rotate">
@@ -116,27 +118,24 @@ export const Banner = () => {
 
                   <div className="description-wrapper">
                     <p>
-                      I'm a dedicated and fast-learning developer with a strong foundation in 
-                      <span className="highlight"> C++</span>, 
-                      <span className="highlight"> Data Structures & Algorithms</span>, and core 
-                      <span className="highlight"> Computer Science</span> concepts. I'm currently building 
-                      expertise in frontend development using 
-                      <span className="highlight"> HTML, CSS, JavaScript, and React</span>, and exploring 
-                      <span className="highlight"> Node.js</span> for backend development.
+                      I am an ambitious Software Engineer specializing in creating scalable full-stack applications and solving complex algorithmic problems. With a robust foundation in 
+                      <span className="highlight"> C++</span> and 
+                      <span className="highlight"> Data Structures & Algorithms</span>, I build seamless, high-performance web experiences using modern ecosystems like 
+                      <span className="highlight"> React, Node.js, and MongoDB</span>. I thrive on translating business logic into elegant, maintainable code.
                     </p>
                     
                     <div className="feature-list">
                       <div className="feature-item">
                         <Code className="feature-icon" />
-                        <span>Clean Code</span>
+                        <span>Clean Code Architecture</span>
                       </div>
                       <div className="feature-item">
                         <span className="feature-icon">⚡</span>
-                        <span>Problem Solving</span>
+                        <span>Performance Optimization</span>
                       </div>
                       <div className="feature-item">
                         <span className="feature-icon">🚀</span>
-                        <span>Scalable Apps</span>
+                        <span>Scalable Full-Stack Engineering</span>
                       </div>
                     </div>
                   </div>

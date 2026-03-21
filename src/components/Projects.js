@@ -12,28 +12,23 @@ export const Projects = () => {
 
   const projects = [
     {
-      title: "Password Generator",
-      description: "HTML5, CSS, JS",
+      title: "Secure Password Generator",
+      description: "A zero-dependency application featuring customizable entropy and real-time password strength validation using HTML5, CSS, and JS.",
       imgUrl: projImg1,
       link: "https://raushan950.github.io/password-producer/",
     },
     {
-      title: "fitness tracker website",
-      description: "React, CSS,node.js,express.js,mongodb",
+      title: "Fitness & Nutrition Tracker",
+      description: "A robust MERN stack platform (React, Node.js, Express, MongoDB) for users to seamlessly log, monitor, and visualize their daily fitness goals.",
       imgUrl: projImg2,
       link: "https://github.com/raushan950/FitnessTrack",
     },
-   
-    
     {
-      title: "QR Code Generator",
-      description: "HTML, CSS, JS, ReactJS",
+      title: "Dynamic QR Code Generator",
+      description: "A fast, ReactJS-based utility that dynamically converts text and URLs into downloadable, high-fidelity QR codes on the edge.",
       imgUrl: projImg3,
       link: "https://raushan950.github.io/basic-project/",
     },
-    
-    
-    
   ];
 
   return (
@@ -61,12 +56,6 @@ export const Projects = () => {
                           })
                         }
                       </Row>
-                    </Tab.Pane>
-                    <Tab.Pane eventKey="section">
-                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque quam, quod neque provident velit, rem explicabo excepturi id illo molestiae blanditiis, eligendi dicta officiis asperiores delectus quasi inventore debitis quo.</p>
-                    </Tab.Pane>
-                    <Tab.Pane eventKey="third">
-                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque quam, quod neque provident velit, rem explicabo excepturi id illo molestiae blanditiis, eligendi dicta officiis asperiores delectus quasi inventore debitis quo.</p>
                     </Tab.Pane>
                   </Tab.Content>
                 </Tab.Container>

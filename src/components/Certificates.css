@@ -1,0 +1,26 @@
+/* Update Certificates Section Background */
+.certificates {
+  background-image: url('../assets/img/banner-bg.png') !important;
+  background-position: center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  overflow: hidden !important;
+}
+
+.certificates::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at top right, rgba(170, 54, 124, 0.15) 0%, rgba(0, 0, 0, 0.95) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.certificates h2, 
+.certificates .cert-subtitle {
+  position: relative;
+  z-index: 2;
+}

@@ -2,6 +2,7 @@ import { Container, Row, Col } from "react-bootstrap";
 import { ArrowRightCircle } from "react-bootstrap-icons";
 import colorSharp2 from "../assets/img/color-sharp2.png";
 import TrackVisibility from 'react-on-screen';
+import "./Certificates.css";
 
 export const Certificates = () => {
   const certificates = [

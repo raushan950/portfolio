@@ -145,7 +145,7 @@ export const Banner = () => {
                       className="download-btn"
                       onClick={() =>
                         window.open(
-                          "https://drive.google.com/file/d/12QYEVJJepM-LhIkwidvdeNFZifjj5KSh/view?usp=sharing"
+                          "/Raushan Kumarcvtoeditedfinal.pdf"
                         )
                       }
                     >

@@ -8,21 +8,21 @@ export const Education = () => {
   const educationList = [
     {
       degree: "B.Tech in Computer Science and Engineering",
-      institution: "Techno Main Salt Lake, Kolkata",
+      institution: "Lovely professional university -jalandhar punjab",
       date: "2023 - 2027",
       description: "Focusing on Software Development, Data Structures & Algorithms, and modern web technologies. Building scalable full-stack applications.",
       icon: <Mortarboard className="timeline-icon-svg" />
     },
     {
       degree: "Higher Secondary (Class XII)",
-      institution: "Gyan Niketan Senior Secondary School, Patna",
+      institution: "Veena Vidya Niketan Senior Secondary School, Patna",
       date: "2021 - 2023",
       description: "Studied Physics, Chemistry, and Mathematics. Developed strong analytical and problem-solving skills.",
       icon: <Book className="timeline-icon-svg" />
     },
     {
       degree: "Secondary (Class X)",
-      institution: "RPS Public School, Patna",
+      institution: "Lakshaya International Academy- hajipur, Bihar ",
       date: "2020 - 2021",
       description: "Foundation in science and mathematics. Participated in various academic and extracurricular activities.",
       icon: <Trophy className="timeline-icon-svg" />
